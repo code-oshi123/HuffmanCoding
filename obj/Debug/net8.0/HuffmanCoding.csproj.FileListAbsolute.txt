@@ -1,0 +1,14 @@
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\bin\Debug\net8.0\HuffmanCoding.exe
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\bin\Debug\net8.0\HuffmanCoding.deps.json
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\bin\Debug\net8.0\HuffmanCoding.runtimeconfig.json
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\bin\Debug\net8.0\HuffmanCoding.dll
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\bin\Debug\net8.0\HuffmanCoding.pdb
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.AssemblyInfoInputs.cache
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.AssemblyInfo.cs
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.csproj.CoreCompileInputs.cache
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.dll
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\refint\HuffmanCoding.dll
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.pdb
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\HuffmanCoding.genruntimeconfig.cache
+C:\Users\ushan\OneDrive\Desktop\Apiit Foundation\L5\Semester_2\Assignments\DDS\CB014599\HuffmanCoding\obj\Debug\net8.0\ref\HuffmanCoding.dll
